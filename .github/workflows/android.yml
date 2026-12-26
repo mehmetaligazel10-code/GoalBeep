@@ -40,4 +40,4 @@ jobs:
         with:
           name: GoalBeep-APK
           path: build/app/outputs/flutter-apk/app-release.apk
-```
+
