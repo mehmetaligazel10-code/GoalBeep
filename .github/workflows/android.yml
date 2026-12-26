@@ -18,10 +18,9 @@ jobs:
           channel: stable
           cache: true
 
-      - name: Generate Android platform files
+      - name: Set Android app name
         run: |
-          flutter create --platforms=android --org com.goalbeep --project-name goalbeep /tmp/goalbeep_android
-          cp -R /tmp/goalbeep_android/android ./android
+          sed -i 's/android:label="goalbeep"/android:label="GoalBeep"/' android/app/src/main/AndroidManifest.xml
 
       - name: Get dependencies
         run: flutter pub get
