@@ -364,6 +364,27 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
           ),
           const Spacer(),
+          const Column(
+            crossAxisAlignment: CrossAxisAlignment.end,
+            children: [
+              Text(
+                'BUILD 007',
+                style: TextStyle(
+                  color: green,
+                  fontSize: 9,
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
+              Text(
+                'v1.0.1',
+                style: TextStyle(
+                  color: muted,
+                  fontSize: 9,
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(width: 5),
           IconButton(
             onPressed: loadMatches,
             icon: const Icon(Icons.refresh),
